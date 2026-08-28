@@ -68,7 +68,9 @@ const PERSONAS = [
       { time: "2021 – 2024", role: "Chuyên viên Vận hành Khóa học trực tuyến", org: "ONSCHOOL (Trường học trực tuyến)",
         points: [
           "Triển khai & quản trị 1.000+ khóa học trên Moodle LMS, hỗ trợ 12.000+ học viên",
-          "Chủ dự án Course 2.0: tối ưu learner journey, chuyển giao sản phẩm B2B",
+          "Báo cáo vận hành theo tuần, tháng và kỳ 6 tháng: tiến độ, sự vụ phát sinh, số khóa & số học viên (Google Sheets, Slides, báo cáo Moodle)",
+          "Làm việc trực tiếp với các trường đại học để tùy biến hệ thống LMS theo yêu cầu từng trường",
+          "Kiểm thử UAT & cập nhật module trên hệ thống đang chạy; làm chủ dự án Course 2.0 ở giai đoạn brainstorm và thiết kế sơ đồ hệ thống",
           "Xây dựng SOP & quy trình vận hành đào tạo trực tuyến",
           "Làm việc trực tiếp với 100+ giảng viên & đối tác đào tạo; giữ tỷ lệ phản hồi học viên >90% trong 24h",
         ] },
@@ -203,7 +205,7 @@ const PERSONAS = [
         points: [
           "Vận hành 1.000+ khóa học trên Moodle LMS: enrollment, phân quyền, quiz & gradebook, certificate",
           "Xây dựng SOP & quy trình vận hành - hiểu quy trình đau ở đâu trước khi nói chuyện tự động hoá nó",
-          "Chủ dự án Course 2.0: tối ưu learner journey, chuyển giao sản phẩm B2B",
+          "Kiểm thử UAT và cập nhật module trên hệ thống đang chạy; làm chủ dự án Course 2.0 ở giai đoạn brainstorm và thiết kế sơ đồ hệ thống",
         ] },
       { time: "2018 - 2025", role: "Nghiệp vụ doanh nghiệp & vận hành", org: "Gia Phạm · INCOM · Amelya · ILA · Nhật Tân · Hoa Anh Thảo",
         points: [
