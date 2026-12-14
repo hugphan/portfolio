@@ -112,6 +112,66 @@
     });
   }
 
+  /* ---------- Thiet ke ---------- */
+
+  function dungThietKe() {
+    var goc = document.getElementById("thiet-ke");
+    if (!goc || typeof NHOM_THIET_KE === "undefined") return;
+
+    var hop = document.getElementById("xem-anh");
+    var hopAnh = hop && hop.querySelector("img");
+    var hopTen = hop && hop.querySelector(".xem-ten");
+    if (hop) {
+      hop.querySelector(".dong").addEventListener("click", function () {
+        hop.close();
+      });
+      /* Bam ra ngoai anh (vao nen toi) cung dong. */
+      hop.addEventListener("click", function (e) {
+        if (e.target === hop) hop.close();
+      });
+    }
+
+    NHOM_THIET_KE.forEach(function (nhom) {
+      var muc = tao("section", "nhom ra");
+
+      var dau = tao("div", "nhom-dau");
+      dau.appendChild(tao("h2", null, nhom.ten));
+      dau.appendChild(tao("span", "dem", nhom.anh.length + " thiết kế"));
+      muc.appendChild(dau);
+
+      muc.appendChild(tao("p", "nhom-mo-ta", nhom.mo_ta));
+
+      var luoi = tao("div", "luoi-anh");
+      nhom.anh.forEach(function (a) {
+        var hinh = tao("figure", "tk");
+        var nut = tao("button", "tk-nut");
+        nut.type = "button";
+        nut.setAttribute("aria-label", "Xem lớn: " + a.ten);
+        var img = tao("img");
+        img.src = "anh/" + a.file;
+        img.alt = a.ten;
+        img.loading = "lazy";
+        nut.appendChild(img);
+        nut.addEventListener("click", function () {
+          if (!hop || !hop.showModal) {
+            window.open(img.src, "_blank");
+            return;
+          }
+          hopAnh.src = img.src;
+          hopAnh.alt = a.ten;
+          hopTen.textContent = a.ten;
+          hop.showModal();
+        });
+        hinh.appendChild(nut);
+        hinh.appendChild(tao("figcaption", "the-ten", a.ten));
+        luoi.appendChild(hinh);
+      });
+      muc.appendChild(luoi);
+
+      goc.appendChild(muc);
+    });
+  }
+
   /* ---------- Lien he ---------- */
 
   function dungLienHe() {
@@ -166,6 +226,7 @@
 
   dungMoMan();
   dungCacNhom();
+  dungThietKe();
   dungLienHe();
   batHienDan();
 })();

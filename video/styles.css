@@ -318,6 +318,55 @@ main {
   line-height: 1.45;
 }
 
+/* ---------- Thiet ke ---------- */
+/* Cot kieu masonry: anh doc, ngang, vuong xep sat nhau, khong cat anh. */
+.luoi-anh { columns: 3 240px; column-gap: 1.25rem; }
+.tk { margin: 0 0 1.5rem; break-inside: avoid; display: grid; gap: 0.6rem; }
+.tk-nut {
+  padding: 0;
+  border: 1px solid var(--vach);
+  background: var(--mat);
+  cursor: zoom-in;
+  overflow: hidden;
+  display: block;
+  width: 100%;
+}
+/* Standee 1:3 se chiem ca cot: cat bot phan duoi trong luoi, bam vao
+   van xem du anh trong hop xem lon. */
+.tk-nut img {
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.3s ease;
+}
+.tk-nut:hover img,
+.tk-nut:focus-visible img { transform: scale(1.03); }
+
+.xem-anh {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  max-width: 94vw;
+  max-height: 94vh;
+  color: var(--chu);
+}
+.xem-anh::backdrop { background: rgba(10, 10, 10, 0.92); }
+.xem-anh img { max-width: 94vw; max-height: 86vh; width: auto; height: auto; margin: 0 auto; }
+.xem-ten { text-align: center; margin: 0.6rem 0 0; font-size: 0.95rem; }
+.dong {
+  position: fixed;
+  top: 0.75rem;
+  right: 1rem;
+  font-size: 2rem;
+  line-height: 1;
+  background: none;
+  border: 0;
+  color: var(--chu);
+  cursor: pointer;
+}
+
 /* ---------- Lien he ---------- */
 .lien-he {
   margin: 5rem 0 0;

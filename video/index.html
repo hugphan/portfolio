@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Phan Quốc Hùng — Quay dựng video</title>
-  <meta name="description" content="Portfolio video của Phan Quốc Hùng: dựng video ngắn, quảng cáo sản phẩm, ứng dụng AI trong hậu kỳ." />
+  <title>Phan Quốc Hùng — Video &amp; Thiết kế</title>
+  <meta name="description" content="Portfolio video của Phan Quốc Hùng: dựng video ngắn, quảng cáo sản phẩm, thiết kế ấn phẩm, ứng dụng AI." />
   <!-- Trang video gui kem ho so ung tuyen, khong can len Google. -->
   <meta name="robots" content="noindex" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20260818_6" />
+  <link rel="stylesheet" href="styles.css?v=20261214" />
 </head>
 <body>
 
@@ -38,6 +38,9 @@
   <!-- ===== CAC NHOM TAC PHAM (app.js do vao) ===== -->
   <div id="tac-pham" class="truc"></div>
 
+  <!-- ===== THIET KE (app.js do vao tu thiet-ke.js) ===== -->
+  <div id="thiet-ke" class="truc"></div>
+
   <!-- ===== LIEN HE ===== -->
   <section class="lien-he" id="lien-he">
     <h2>Liên hệ</h2>
@@ -46,12 +49,19 @@
   </section>
 </main>
 
+<dialog class="xem-anh" id="xem-anh" aria-label="Xem thiết kế">
+  <button type="button" class="dong" aria-label="Đóng">×</button>
+  <img alt="" />
+  <p class="xem-ten"></p>
+</dialog>
+
 <footer class="chan">
   <span>Phan Quốc Hùng · Video Editor</span>
 </footer>
 
 <script src="../data.js?v=20260818_6"></script>
 <script src="videos.js?v=20260818_6"></script>
-<script src="app.js?v=20260818_6"></script>
+<script src="thiet-ke.js?v=20261214b"></script>
+<script src="app.js?v=20261214"></script>
 </body>
 </html>
