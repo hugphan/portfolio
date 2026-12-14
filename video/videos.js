@@ -1,5 +1,5 @@
 /* ============================================================
-   videos.js - danh sach video cua rieng trang /hyperwork/
+   videos.js - danh sach video cua rieng trang /video/
 
    Cấu trúc sắp xếp & văn phong mô tả khiêm tốn, chân thật:
    1. Video mở màn: Khai trương Chen Trần (nhiều góc máy, ánh sáng, speed ramp)
